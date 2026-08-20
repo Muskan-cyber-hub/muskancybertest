@@ -6,6 +6,10 @@
   -  - [Hello world](https://github.com/)
   - <h2>📺 Certifications </h2>
   [Foundation of cyber security](https://coursera.org/share/c41ba81b8a6ced3164366803b126633d/)
+I learned the basic principles of cybersecurity and how organizations protect their systems, networks, and data from cyber threats. I studied the CIA Triad (Confidentiality, Integrity, and Availability), common cybersecurity threats and risks, vulnerabilities, security controls, and the importance of protecting sensitive information.
+ [Portfolio Activity](https://coursera.org/share/c41ba81b8a6ced3164366803b126633d/)
+
+  
   
   [Introduction to Ethical Hacking Principles](https://coursera.org/share/b021ac40092e281a119caa7edda669da/)
 
